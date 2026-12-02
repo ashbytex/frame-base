@@ -1,2 +1,5 @@
 # frame-base
-Lightweight Django utilities and helpers (frame-base)
+
+Lightweight `Django` utilities maintained by @ashbytex.
+
+- Focus: Parsing messy exports so nobody has to open Excel.
